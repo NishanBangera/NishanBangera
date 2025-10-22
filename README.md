@@ -1,3 +1,15 @@
+# 💫 Hi 👋, I'm Nishan Bangera  
+**A passionate Full Stack Developer from India**  
+
+I love building scalable web applications and experimenting with modern technologies. Currently exploring **Generative AI** and how it can be integrated into real-world projects.  
+
+💌 **Email Me:** [nishanbangera4321@gmail.com](mailto:nishanbangera4321@gmail.com) for collaborations, projects, or just to talk tech!  
+
+- 🔭 **I’m currently working on:** *DevConnect* — a platform that enables developers to connect, collaborate, and share insights.  
+- 🌱 **I’m currently learning:** Generative AI and advanced agentic workflows.  
+- 👯 **I’m looking to collaborate on:** AI-driven or full-stack projects that make developer workflows smoother.  
+- 💬 **Ask me about:** Web development, APIs, GraphQL, Cloud integrations, or building efficient full-stack solutions.  
+- ⚡ **Fun fact:** I enjoy turning complex ideas into clean, functional products — and exploring how AI can make development even more creative!
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/NishanBangeraa) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nishanbangeraa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nishan-bangera-a722a6252) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/NishanBangera8) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nishanbangera4321@gmail.com) 
@@ -8,6 +20,12 @@
 ![](https://github-readme-stats.vercel.app/api?username=NishanBangera&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=NishanBangera&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=NishanBangera&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=NishanBangera&theme=radical&no-frame=false&no-bg=true&margin-w=4)
