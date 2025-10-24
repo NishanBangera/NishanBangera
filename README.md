@@ -3,7 +3,7 @@
 
 I love building scalable web applications and experimenting with modern technologies. Currently exploring **Generative AI** and how it can be integrated into real-world projects.  
 
-💌 **Email Me:** [nishanbangera4321@gmail.com](mailto:nishanbangera4321@gmail.com) for collaborations, projects, or just to talk tech!  
+💌 **Email Me:** [nishanbangera4321@gmail.com](mailto:nishanbangera4321@gmail.com) for collaborations, projects, or just to talk about tech!  
 
 - 🔭 **I’m currently working on:** *DevConnect* — a platform that enables developers to connect, collaborate, and share insights.  
 - 🌱 **I’m currently learning:** Generative AI and advanced agentic workflows.  
